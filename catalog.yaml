@@ -12,6 +12,14 @@ homemade:
     path: skills/feishu-claude-bridge
     desc: 从飞书远控/通知本机 Claude Code（lark-channel-bridge）
 
+  - name: browser-mcp-search
+    path: skills/browser-mcp-search
+    desc: 用 playwright MCP 在已登录浏览器搜索/交互（小红书等站点图）
+
+  - name: xhs-hiking-route-planning
+    path: skills/xhs-hiking-route-planning
+    desc: 以小红书帖子为信息源的徒步/重装露营路线规划方法论
+
   - name: plannotator-feedback
     path: skills/plannotator-feedback
     desc: 在 VS Code 内批注文档、目录或代码更改，等待反馈并自动修改、复审
@@ -27,6 +35,11 @@ external:
     kind: git
     url: https://github.com/maxiaosong1124/ncu-cuda-profiling-skill.git
     desc: NCU (Nsight Compute) 自动化 profiling 工作流
+
+  - name: humanizer
+    kind: git
+    url: https://github.com/blader/humanizer.git
+    desc: 去除英文文本的 AI 写作痕迹（基于 Wikipedia "Signs of AI writing"）
 
   # ── plugin 类：claude plugin marketplace add + install ─────────────────
   # （按需开启。plugin 粒度是整个插件，会带来该插件全部 skill。）
