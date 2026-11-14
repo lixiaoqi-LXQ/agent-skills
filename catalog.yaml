@@ -41,6 +41,12 @@ external:
     url: https://github.com/blader/humanizer.git
     desc: 去除英文文本的 AI 写作痕迹（基于 Wikipedia "Signs of AI writing"）
 
+  - name: slidev
+    kind: git
+    url: https://github.com/slidevjs/slidev.git
+    subdir: skills/slidev
+    desc: Slidev 开发者幻灯片：Markdown/Vue/动画/代码高亮
+
   # ── plugin 类：claude plugin marketplace add + install ─────────────────
   # （按需开启。plugin 粒度是整个插件，会带来该插件全部 skill。）
   # marketplace = `claude plugin marketplace add` 的源（github owner/repo 或 url）
