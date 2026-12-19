@@ -4,6 +4,10 @@
 version: 1
 
 homemade:
+  - name: visual-thinking
+    path: skills/visual-thinking
+    desc: 用空间关系与状态变化解释机制、架构和方案差异，离线交互图零新增依赖
+
   - name: notify-user
     path: skills/notify-user
     desc: 长任务完成、重要里程碑或需要介入时，通过 OSC 9 通知用户
