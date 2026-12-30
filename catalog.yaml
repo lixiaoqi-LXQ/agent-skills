@@ -1,31 +1,44 @@
-# 技能总目录（homemade + external）。提交到 git，跨机器共享。
+# 技能与用户级说明总目录（instructions + homemade + external）。提交到 git，跨机器共享。
 # local.yaml（每台机器的选择，gitignored）从这里挑选。
 # 字段说明见 docs/install-design.md。
 version: 1
 
+instructions:
+  base: instructions/AGENTS.md
+  optional:
+    - name: device-lock
+      path: instructions/optional/device-lock.md
+      desc: 共享 CPU/GPU 服务器统一文件锁（~/device.lock + flock）
+
 homemade:
   - name: orca-visual-explainer
     path: skills/orca-visual-explainer
+    default: true
     desc: 在 Orca 中用空间关系与状态变化解释机制、架构和方案差异，离线交互图零新增依赖
 
   - name: notify-user
     path: skills/notify-user
+    default: true
     desc: 长任务完成、重要里程碑或需要介入时，通过 OSC 9 通知用户
+
+  - name: xhs-hiking-route-planning
+    path: skills/xhs-hiking-route-planning
+    default: true
+    desc: 以小红书帖子为信息源的徒步/重装露营路线规划方法论
 
   - name: feishu-claude-bridge
     path: skills/feishu-claude-bridge
+    default: false
     desc: 从飞书远控/通知本机 Claude Code（lark-channel-bridge）
 
   - name: browser-mcp-search
     path: skills/browser-mcp-search
+    default: false
     desc: 用 playwright MCP 在已登录浏览器搜索/交互（小红书等站点图）
-
-  - name: xhs-hiking-route-planning
-    path: skills/xhs-hiking-route-planning
-    desc: 以小红书帖子为信息源的徒步/重装露营路线规划方法论
 
   - name: plannotator-feedback
     path: skills/plannotator-feedback
+    default: false
     desc: 在 VS Code 内批注文档、目录或代码更改，等待反馈并自动修改、复审
 
 external:

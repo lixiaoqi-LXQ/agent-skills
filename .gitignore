@@ -1,5 +1,7 @@
 local.yaml
 *.local.yaml
+.build/
+instructions/local.md
 __pycache__/
 *.pyc
 .playwright-mcp/

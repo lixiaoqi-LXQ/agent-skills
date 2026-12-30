@@ -1,10 +1,15 @@
 # 本机选择（此文件为样例；真实的 local.yaml 被 .gitignore 忽略，每台机器独立）。
 # selected: 开启的技能 name（必须能在 catalog.yaml 或本文件 machine_local 中解析）。
 # machine_local: 本机发现的、未进共享 catalog 的技能（带安装元数据）。
+# instructions: 用户级全局说明配置（缺省默认 enabled: true, extras: []）。
 selected:
+  - orca-visual-explainer
   - notify-user
-  - feishu-claude-bridge
+  - xhs-hiking-route-planning
 machine_local: []
+instructions:
+  enabled: true
+  extras: []          # 例如在共享 GPU 服务器上可填: [device-lock]
 # machine_local 条目示例：
 #   - name: some-skill
 #     kind: git            # git | plugin | homemade-local
